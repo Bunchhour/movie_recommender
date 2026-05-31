@@ -1,0 +1,35 @@
+# Data (never commit)
+/data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.dist/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model artifacts (generated)
+/model_package/trained_models/*
+!/model_package/trained_models/.gitkeep
+*.pkl
+*.joblib
+*.onnx
+
+# OS
+.DS_Store
+Thumbs.db
